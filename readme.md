@@ -1,64 +1,55 @@
-README: Window Navigation Hotkeys (AutoHotkey)
-Overview
-This script enables fast navigation and control of windows using keyboard shortcuts. It applies only when an active window is detected, ensuring efficient window, cursor, and virtual desktop movement.
+# Window Navigation Hotkeys (AutoHotkey)
 
-Installation
-Install AutoHotkey: Download and install AutoHotkey from the official site.
+## Overview
+This AutoHotkey script provides customizable keyboard and mouse shortcuts for efficient window navigation and virtual desktop switching on Windows. It enhances productivity by mapping intuitive hotkeys to arrow keys, selection commands, and virtual desktop controls.
 
-Create the Script:
+## Installation
+1. Download and install [AutoHotkey](https://www.autohotkey.com/).
+2. Create a new file `window_navigation.ahk`.
+3. Paste your script code into this file.
+4. Run the script by double-clicking `window_navigation.ahk`.
 
-Open Notepad, paste the full script.
+## Hotkey Summary
 
-Save as window_navigation.ahk.
+### Arrow Navigation (Alt + ...)
+- `Alt + I` — Move cursor/selection **Up**
+- `Alt + J` — Move **Left**
+- `Alt + K` — Move **Down**
+- `Alt + L` — Move **Right**
+- `Alt + U` — Go to **Home** (start of line/area)
+- `Alt + O` — Go to **End** (end of line/area)
 
-Run Script: Double-click the saved .ahk file to activate.
+### Selection Movement (Shift + Alt + ...)
+- `Shift + Alt + I` — Select **Up**
+- `Shift + Alt + J` — Select **Left**
+- `Shift + Alt + K` — Select **Down**
+- `Shift + Alt + L` — Select **Right**
+- `Shift + Alt + U` — Select to **Home**
+- `Shift + Alt + O` — Select to **End**
 
-Hotkey Summary
-Arrow Navigation (Alt + ...)
-Alt+I: Move cursor/selection Up.
+### Block Selection
+- `Ctrl + Shift + J` — Select to the **left** (word/block)
+- `Ctrl + Shift + L` — Select to the **right**
 
-Alt+J: Move Left.
+### Special Controls
+- `Alt + Backspace` — Delete (same as pressing Delete)
 
-Alt+K: Move Down.
+### Virtual Desktop Switching (Swapped Mouse Wheel Actions)
+- `Shift + Wheel Up` — Switch to **previous** virtual desktop
+- `Shift + Wheel Down` — Switch to **next** virtual desktop
 
-Alt+L: Move Right.
+## How to Reload or Exit
+- To reload the script after changes, right-click the green AutoHotkey icon in the system tray and select **Reload This Script**.
+- To exit, right-click the icon and choose **Exit**.
 
-Alt+U: Go to Home (start of line/area).
+## Notes
+- Hotkeys are active only when a window is focused.
+- Customize further by editing the `.ahk` file.
 
-Alt+O: Go to End (end of line/area).
+## Resources
+- [AutoHotkey Official Documentation](https://www.autohotkey.com/docs/)
+- [AutoHotkey Beginner Tutorial](https://www.autohotkey.com/docs/v1/Tutorial.htm)
 
-Selection Movement (Shift + Alt + ...)
-Shift+Alt+I: Select Up.
+---
 
-Shift+Alt+J: Select Left.
-
-Shift+Alt+K: Select Down.
-
-Shift+Alt+L: Select Right.
-
-Shift+Alt+U: Select to Home.
-
-Shift+Alt+O: Select to End.
-
-Block Selection
-Ctrl+Shift+J: Select to the left (word/block).
-
-Ctrl+Shift+L: Select to the right.
-
-Special Controls
-Alt+Backspace: Delete (same as pressing Delete).
-
-Shift+Mouse Wheel Up: Switch to next virtual desktop.
-
-Shift+Mouse Wheel Down: Switch to previous virtual desktop.
-
-Notes
-All hotkeys work only when an active window is present.
-
-To terminate, right-click the green “H” icon in the system tray and choose Exit.
-
-Troubleshooting
-If hotkeys don’t trigger, ensure AutoHotkey is running and the script is loaded.
-
-For additional help, visit [AutoHotkey documentation].
-
+Feel free to customize it to fit your workflow!
